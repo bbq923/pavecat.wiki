@@ -1,6 +1,7 @@
 ***자신이 게재한 영상이 아니더라도, 자막을 생성하고 적용할 수 있습니다.***
 ## Main Page Spec
 
+[[https://github.com/bbq923/pavecat/blob/master/github_wiki/img/pavecat_main_page.png]]
 
 * Youtube 영상 링크로 번역할 영상을 검색합니다.
   * 이미 번역 페이지가 존재할 경우 해당 페이지로 이동하고, 없으면 새 번역 페이지를 생성합니다.
