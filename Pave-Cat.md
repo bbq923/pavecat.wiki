@@ -9,6 +9,9 @@
 * 가장 많이 번역이 요청된 페이지 리스트를 볼 수 있습니다.
 
 ## Translation Page Spec
+
+[[https://github.com/bbq923/pavecat/blob/master/github_wiki/img/pavecat_translation_page.png]]
+
 * 우측에 있는 자막 단위의 리스트를 확인할 수 있습니다.
   * 가리기로 리스트를 숨길 수 있습니다.
   * 리스트의 특정 자막을 클릭하면, 영상의 해당 위치로 이동해 재생합니다.
